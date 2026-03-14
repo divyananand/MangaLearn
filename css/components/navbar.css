@@ -1,0 +1,27 @@
+/* ===== PROGRESS BAR ===== */
+#progress-bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--pink),var(--pink-light));z-index:9997;width:0%;transition:width .1s linear}
+
+/* ===== NAVBAR ===== */
+#navbar{position:fixed;top:0;left:0;right:0;z-index:500;transition:all .35s;opacity:0;transform:translateY(-20px)}
+#navbar.visible{opacity:1;transform:none;background:rgba(7,12,24,.88);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1260px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo{font-family:'Bangers',cursive;font-size:1.65rem;color:var(--pink);letter-spacing:.07em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.nav-logo-icon{width:28px;height:28px;background:var(--pink);border:2px solid #000;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:900;color:#fff;border-radius:3px;flex-shrink:0}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:var(--gray);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--pink);transition:width .25s}
+.nav-links a:hover{color:var(--white)}
+.nav-links a:hover::after{width:100%}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.mobile-toggle{display:none;background:none;border:1px solid var(--border);border-radius:4px;color:var(--white);cursor:pointer;padding:6px 10px;font-size:1.1rem}
+#mobile-menu{display:none;background:var(--ink);border-top:1px solid var(--border);padding:20px 28px 28px}
+#mobile-menu a{display:block;color:var(--gray);text-decoration:none;padding:12px 0;font-weight:500;border-bottom:1px solid var(--border)}
+#mobile-menu a:hover{color:var(--white)}
+.nav-btns{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+
+/* ===== ANNOUNCEMENT BAR ===== */
+#announce-bar{background:linear-gradient(90deg,var(--pink),var(--pink-light),var(--pink));background-size:200% 100%;animation:shimmer 4s linear infinite;padding:10px 24px;text-align:center;font-size:.82rem;font-weight:600;color:#fff;letter-spacing:.04em;position:relative;z-index:501;display:flex;align-items:center;justify-content:center;gap:12px}
+#announce-bar a{color:#fff;text-decoration:underline;opacity:.85}
+#announce-bar a:hover{opacity:1}
+#announce-close{background:none;border:none;color:#fff;cursor:pointer;opacity:.7;font-size:1.1rem;margin-left:16px;padding:0 4px;line-height:1}
+#announce-close:hover{opacity:1}

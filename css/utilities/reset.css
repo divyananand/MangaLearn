@@ -1,0 +1,18 @@
+/* ===== RESET & BASE ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden;cursor:none}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--ink)}
+::-webkit-scrollbar-thumb{background:var(--pink);border-radius:2px}
+
+/* ===== CUSTOM CURSOR ===== */
+#cursor{position:fixed;pointer-events:none;z-index:9999;mix-blend-mode:difference}
+#cursor-dot{width:8px;height:8px;background:#fff;border-radius:50%;position:fixed;transform:translate(-50%,-50%);transition:transform .1s;pointer-events:none;z-index:9999}
+#cursor-ring{width:36px;height:36px;border:1.5px solid rgba(255,61,123,.8);border-radius:50%;position:fixed;transform:translate(-50%,-50%);pointer-events:none;z-index:9998;transition:width .2s,height .2s,border-color .2s;}
+body.cursor-hover #cursor-ring{width:52px;height:52px;border-color:var(--pink);background:rgba(255,61,123,.06)}
+body.cursor-hover #cursor-dot{transform:translate(-50%,-50%) scale(0)}
+
+/* ===== TYPOGRAPHY ===== */
+.font-display{font-family:'Bangers',cursive;letter-spacing:.06em}

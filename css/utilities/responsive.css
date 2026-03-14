@@ -1,0 +1,22 @@
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .testimonials-grid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .wyg-grid,.faq-layout,.final-grid{grid-template-columns:1fr}
+  .steps-grid,.usecases-grid,.styles-grid,.gallery-grid,.pricing-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .nav-links,.nav-actions{display:none}
+  .mobile-toggle{display:block}
+  .hero-stats{gap:20px}
+  .hero-stat-divider{display:none}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .demo-panels{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .footer-top{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start}
+  .hero-cta{flex-direction:column;align-items:center}
+  .pricing-toggle{flex-wrap:wrap;justify-content:center}
+}

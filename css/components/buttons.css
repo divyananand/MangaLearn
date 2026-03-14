@@ -1,0 +1,17 @@
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 22px;font-family:'DM Sans',sans-serif;font-weight:600;font-size:.875rem;border-radius:5px;cursor:pointer;transition:all .2s;border:2px solid transparent;text-decoration:none;position:relative;overflow:hidden;white-space:nowrap}
+.btn::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.08);opacity:0;transition:opacity .2s}
+.btn:hover::after{opacity:1}
+.btn-ghost{background:transparent;color:var(--gray);border-color:transparent}
+.btn-ghost:hover{color:var(--white)}
+.btn-pink{background:var(--pink);color:#fff;border-color:var(--pink);box-shadow:0 4px 20px rgba(255,61,123,.3)}
+.btn-pink:hover{background:var(--pink-light);transform:translateY(-1px);box-shadow:0 6px 28px rgba(255,61,123,.45)}
+.btn-outline{background:transparent;color:var(--pink);border-color:var(--pink)}
+.btn-outline:hover{background:var(--pink);color:#fff}
+.btn-lg{padding:14px 40px;font-size:1.05rem}
+.btn-xl{padding:18px 52px;font-size:1.15rem;border-radius:6px}
+
+/* ===== BACK TO TOP ===== */
+#back-to-top{position:fixed;bottom:28px;left:28px;width:42px;height:42px;background:var(--card);border:1.5px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .3s;opacity:0;transform:translateY(10px);z-index:600;color:var(--gray)}
+#back-to-top.visible{opacity:1;transform:none}
+#back-to-top:hover{border-color:rgba(255,61,123,.4);color:var(--pink);background:rgba(255,61,123,.08)}

@@ -1,0 +1,43 @@
+/* ===== LIVE PREVIEW / INTERACTIVE DEMO ===== */
+#demo-section{background:var(--ink);padding:100px 24px}
+.demo-container{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:32px;max-width:860px;margin:0 auto;box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.demo-header{display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.demo-dot{width:11px;height:11px;border-radius:50%}
+.demo-input-row{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.demo-input{flex:1;min-width:200px;background:var(--navy2);border:1px solid var(--border);color:var(--white);padding:12px 16px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:.95rem;transition:border-color .2s;outline:none}
+.demo-input:focus{border-color:var(--pink)}
+.demo-input::placeholder{color:var(--gray2)}
+.demo-select{background:var(--navy2);border:1px solid var(--border);color:var(--white);padding:12px 16px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:.9rem;cursor:pointer;outline:none}
+.demo-select:focus{border-color:var(--pink)}
+.demo-style-tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.style-tab{padding:7px 18px;border-radius:999px;border:1.5px solid var(--border);background:transparent;color:var(--gray);font-size:.82rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif}
+.style-tab.active,.style-tab:hover{border-color:var(--pink);color:var(--pink);background:rgba(255,61,123,.08)}
+.demo-preview{background:var(--navy2);border:1px solid var(--border);border-radius:10px;min-height:180px;display:flex;align-items:center;justify-content:center;padding:24px;position:relative;overflow:hidden}
+.demo-preview-inner{text-align:center;position:relative;z-index:1}
+.demo-spinner{width:36px;height:36px;border:3px solid var(--border);border-top-color:var(--pink);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 12px}
+.demo-preview-text{color:var(--gray);font-size:.9rem}
+.demo-result-panel{display:none;text-align:left;width:100%}
+.demo-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.demo-panel-box{background:#111;border:3px solid #000;border-radius:2px;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;font-family:'Bangers',cursive;font-size:.95rem;color:var(--pink);letter-spacing:.05em;position:relative;overflow:hidden}
+.demo-panel-img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.demo-panel-label{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.75);padding:6px 8px;font-size:.72rem;font-weight:600;color:#fff;text-align:center}
+
+/* ===== FINAL CTA ===== */
+#final-cta{background:var(--ink);padding:100px 24px}
+.final-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.final-left h2{font-family:'Bangers',cursive;font-size:clamp(3rem,7vw,6rem);text-transform:uppercase;color:var(--white);line-height:.9;letter-spacing:.04em;margin-bottom:24px}
+.final-left p{color:var(--gray);font-size:1.05rem;margin-bottom:28px;line-height:1.7}
+.contact-link{display:flex;align-items:center;gap:10px;color:var(--gray);font-size:.9rem}
+.contact-link svg{color:var(--pink)}
+.form-panel{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:36px;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:.78rem;color:var(--gray);margin-bottom:7px;font-weight:600;text-transform:uppercase;letter-spacing:.07em}
+.form-group input,.form-group textarea,.form-group select{
+  width:100%;background:var(--navy2);border:1px solid var(--border);
+  color:var(--white);padding:12px 15px;border-radius:8px;font-family:'DM Sans',sans-serif;
+  font-size:.9rem;transition:border-color .2s,box-shadow .2s;resize:none;outline:none
+}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--gray2)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(255,61,123,.12)}
+.form-group select option{background:var(--navy)}
+.btn-full{width:100%;justify-content:center;padding:15px}
